@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.5](https://github.com/open-feature/ruby-sdk-contrib/compare/openfeature-flipt-provider/v0.1.4...openfeature-flipt-provider/v0.1.5) (2026-11-29)
+
+
+### 🧹 Chore
+
+* **deps:** update ruby dependencies ([#353](https://github.com/open-feature/ruby-sdk-contrib/issues/353)) ([ff930ae](https://github.com/open-feature/ruby-sdk-contrib/commit/ff930aefe8534104ab282745e2a104856dcd30a6))
+
 ## [0.1.4](https://github.com/open-feature/ruby-sdk-contrib/compare/openfeature-flipt-provider/v0.1.3...openfeature-flipt-provider/v0.1.4) (2026-11-29)
 
 
